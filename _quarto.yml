@@ -1,0 +1,70 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "projetos/*.qmd"
+  resources:
+    - "arquivos/**"
+    - "imagens/**"
+
+execute:
+  freeze: false
+  echo: false
+  warning: false
+  message: false
+
+lang: pt
+
+website:
+  title: "Gabriel Ferreira Paiva"
+  description: "Fitopatologia · Epidemiologia · Ciência de Dados"
+  site-url: "https://Gabrielgt40.github.io/portfolio"
+  favicon: imagens/perfil.svg
+  page-navigation: false
+  back-to-top-navigation: true
+  reader-mode: false
+  open-graph: true
+  twitter-card: true
+
+  navbar:
+    background: primary
+    left:
+      - href: index.qmd#sobre
+        text: Sobre
+      - href: index.qmd#trajetoria
+        text: Trajetória
+      - href: index.qmd#projetos
+        text: Projetos
+      - href: index.qmd#publicacoes
+        text: Publicações
+      - href: index.qmd#painel
+        text: Painel
+      - href: index.qmd#orientacoes
+        text: Orientações
+      - href: index.qmd#contato
+        text: Contato
+    right:
+      - icon: github
+        href: https://github.com/Gabrielgt40
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/gabriel-ferreira-paiva-061429184/
+        aria-label: LinkedIn
+
+  page-footer:
+    left: "© 2026 Gabriel Ferreira Paiva"
+    right: "Feito com [Quarto](https://quarto.org) e R"
+
+format:
+  html:
+    theme:
+      light: [flatly, estilo.scss]
+      dark: [darkly, estilo-escuro.scss]
+    respect-user-color-scheme: true
+    css: extras.css
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
+    lightbox: true
+    include-after-body: rolagem.html

@@ -1,0 +1,31 @@
+---
+title: "Fenotipagem de podridões de espiga e grãos ardidos em milho"
+subtitle: "Estratégias e ferramentas para a fenotipagem de alto rendimento"
+categories: [Em andamento, Milho, Fenotipagem]
+image: ../imagens/projetos/fenotipagem-milho.svg
+---
+
+[← Voltar aos projetos](../index.qmd#projetos){.btn .btn-outline-primary .btn-sm}
+
+## Sobre o projeto
+
+Desenvolvimento de estratégias e ferramentas para fenotipar, em alto rendimento, podridões de espiga
+e grãos ardidos em milho, com o objetivo de tornar a avaliação dessas doenças mais rápida e padronizada
+em programas de pesquisa e melhoramento.
+
+## Ficha
+
+| | |
+|---|---|
+| **Período** | 2025 – atual |
+| **Situação** | Em andamento |
+| **Natureza** | Projeto de pesquisa |
+| **Financiamento** | Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq) |
+| **Coordenação** | Franklin Jackson Machado |
+| **Meu papel** | Integrante |
+| **Equipe** | Emerson M. Del Ponte, David Aimar Sousa Silva, Klaus Henrique Ratunde, Maíra R. Duffeck, Marston Franceschini, Lucas Romão Gava |
+| **Estudantes** | 2 de mestrado e 2 de doutorado |
+
+## Publicações relacionadas
+
+- PAIVA, G. F.; DUFFECK, M. R.; MACHADO, F. J. *Fusarium species are the main pathogens associated with ear rot in corn producing areas in western and southern Minas Gerais – Brazil.* Plant Health 2025, Honolulu (resumo).

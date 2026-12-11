@@ -1,0 +1,35 @@
+---
+title: "Podridões de colmo e espiga do milho em Minas Gerais"
+subtitle: "Diversidade de espécies, métodos de inoculação e de avaliação, ecologia e epidemiologia"
+categories: [Milho, Epidemiologia, Doutorado]
+image: ../imagens/projetos/podridoes-milho.svg
+---
+
+[← Voltar aos projetos](../index.qmd#projetos){.btn .btn-outline-primary .btn-sm}
+
+## Sobre o projeto
+
+As podridões de espiga e de colmo reduzem a produtividade e a qualidade do milho, inclusive pela
+produção de micotoxinas, mas a dinâmica dos agentes causais em Minas Gerais ainda é pouco conhecida.
+Esta linha de trabalho investigou a incidência e a diversidade de espécies causadoras dessas podridões
+no sul e no oeste do estado, comparou métodos de inoculação e composição do inóculo para as duas
+principais espécies no sul do Brasil, *Fusarium meridionale* e *F. graminearum*, e estudou métodos de
+quantificação, especialmente para a podridão do colmo. É a base da minha tese de doutorado:
+*Maize ear and stalk rot: development and validation of disease evaluation methods and characterization
+of pathogen toxigenic potential and sensitivity to triazoles* (UFV, 2026).
+
+## Ficha
+
+| | |
+|---|---|
+| **Projetos** | *Ecologia, epidemiologia e manejo de podridões de colmo e de espigas do milho em Minas Gerais* (2021–2024) · *Maize ear and stalk rots: species diversity, inoculation and assessment methods to improve disease understanding in Minas Gerais state* (2022–2026) |
+| **Situação** | Concluídos |
+| **Financiamento** | Empresa de Pesquisa Agropecuária de Minas Gerais (EPAMIG); bolsa de doutorado FAPEMIG |
+| **Coordenação** | Franklin Jackson Machado |
+| **Meu papel** | Integrante · doutorando |
+
+## Publicações relacionadas
+
+- PAIVA, G. F.; ANDRADE, L. L. S.; SANTOS, M. L.; FREITAS, M. S.; MACHADO, F. J. *Comparison of quantification methods for assessing Gibberella stalk rot severity on corn.* 13th International Epidemiology Workshop, Foz do Iguaçu, 2024 (resumo).
+- PAIVA, G. F.; DUFFECK, M. R.; MACHADO, F. J. *Fusarium species are the main pathogens associated with ear rot in corn producing areas in western and southern Minas Gerais – Brazil.* Plant Health 2025, Honolulu (resumo).
+- MACHADO, F. J.; PAIVA, G. F.; ASCARI, J. P. *Epidemiologia e manejo de doenças foliares e podridões de espiga e de colmo na cultura do milho.* Boletim de Pesquisa, 20ª ed., 2023.

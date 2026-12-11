@@ -1,0 +1,182 @@
+---
+pagetitle: "Gabriel Ferreira Paiva — Fitopatologia · Ciência de Dados"
+description: "Pesquisa, projetos e publicações."
+image: imagens/perfil.jpg
+page-layout: full
+listing:
+  - id: lista-projetos
+    contents: dados/projetos.yml
+    type: grid
+    grid-columns: 3
+    sort: false
+    image-height: 180px
+    max-description-length: 400
+    fields: [image, title, description, categories]
+---
+
+```{r}
+source("R/funcoes.R")
+```
+
+::: {#inicio .hero}
+
+:::: {.hero-foto}
+![](imagens/perfil.jpg){.foto-perfil .nolightbox fig-alt="Foto de perfil"}
+::::
+
+:::: {.hero-texto}
+[Olá, eu sou]{.saudacao}
+
+[Gabriel Ferreira Paiva]{.nome}
+
+[Ciência aplicada à sanidade vegetal via [ ]{#digitando data-palavras="Manejo Integrado de Doenças|Epidemiologia|Análise de Dados"}]{.subtitulo}
+
+[Ver projetos](#projetos){.btn .btn-primary}
+[<i class="bi bi-download"></i> Baixar CV](arquivos/CV.pdf){.btn .btn-outline-primary download="Gabriel-Ferreira-Paiva-CV.pdf"}
+[Contato](#contato){.btn .btn-outline-primary}
+::::
+
+:::
+
+```{r}
+destaques <- ler_dados("numeros.yml")
+orientacoes <- ler_dados("orientacoes.yml")
+n_orientados <- length(unique(sapply(orientacoes, `[[`, "estudante")))
+destaques <- lapply(destaques, function(d) { if (d$rotulo == "Orientados") d$valor <- n_orientados; d })
+numeros(destaques)
+```
+
+::: {#sobre .secao}
+## Sobre mim
+
+"Aplico **Manejo Integrado de Doenças** e **Análise de Dados** para transformar dados de campo em estratégias de controle de doenças de plantas."
+
+Atualmente Busco novos desafios no mercado para transformar dados agronômicos em decisões estratégicas.
+
+**Interesses:** Fitopatologia · Manejo Integrado de Doenças (MID) ·
+Epidemiologia · Anáise de dados.
+:::
+
+::: {#trajetoria .secao .secao-alt}
+## Trajetória
+
+```{r}
+linha_do_tempo(ler_dados("trajetoria.yml"))
+```
+:::
+
+::: {#projetos .secao}
+## Projetos
+
+:::: {#lista-projetos}
+::::
+:::
+
+::: {#publicacoes .secao .secao-alt}
+## Publicações
+
+Lista completa no [Google Acadêmico](https://scholar.google.com/citations?user=v0qssMYAAAAJ&hl=pt-BR).
+
+```{r}
+meu_nome <- "PAIVA, G. F.;PAIVA, GABRIEL F.;PAIVA, GABRIEL FERREIRA;FERREIRA PAIVA, GABRIEL"
+pubs <- ler_dados("publicacoes.yml")
+contar_tipos(pubs)
+```
+
+### Artigos, livros e capítulos
+
+```{r}
+tipos_principais <- c("Artigos", "Livro", "Capítulos", "Revista")
+lista_publicacoes(pubs, meu_nome, tipos = tipos_principais, titulo_ano = "h4")
+```
+
+::: {.callout-note .bloco-resumos collapse="true" appearance="simple" icon=false}
+## Resumos e resumos expandidos em eventos (`r sum(sapply(pubs, function(p) p$tipo %in% c("Resumo expandido", "Resumo simples")))`) []{.dica-abrir}
+
+```{r}
+lista_publicacoes(pubs, meu_nome, tipos = c("Resumo expandido", "Resumo simples"), titulo_ano = "h5")
+```
+:::
+:::
+
+::: {#painel .secao}
+## Minha pesquisa em números
+
+```{r}
+projetos <- ler_dados("projetos.yml")
+ferramentas <- ler_dados("ferramentas.yml")
+cor <- "#1f6f50"
+```
+
+:::: {.grade-graficos}
+
+::::: {.cartao}
+### Publicações por ano
+
+```{r}
+#| fig-height: 4
+anos <- sapply(pubs, `[[`, "ano")
+grupo <- ifelse(sapply(pubs, `[[`, "tipo") %in% c("Resumo simples", "Resumo expandido"),
+                "Resumos", "Artigos, livros e capítulos")
+contagem <- table(factor(grupo, levels = c("Artigos, livros e capítulos", "Resumos")),
+                  factor(anos, levels = min(anos):max(anos)))
+par(mar = c(4, 4, 1, 1))
+barplot(contagem, col = c(cor, adjustcolor(cor, alpha.f = .35)), border = NA,
+        las = 2, ylab = "Publicações", legend.text = TRUE,
+        args.legend = list(x = "topright", bty = "n", cex = .8))
+```
+:::::
+
+::::: {.cartao}
+### Habilidades
+
+```{r}
+#| fig-height: 4
+tab <- do.call(rbind, lapply(ferramentas, function(g)
+  data.frame(nome = sapply(g$itens, `[[`, "nome"),
+             nivel = sapply(g$itens, `[[`, "nivel"))))
+tab <- tab[order(tab$nivel), ]
+rotulos <- sapply(tab$nome, function(n) paste(strwrap(n, width = 22), collapse = "\n"))
+par(mar = c(4, 11, 1, 1))
+barplot(tab$nivel, names.arg = rotulos, horiz = TRUE, las = 1, cex.names = .8,
+        col = cor, border = NA, xlim = c(0, 5), xlab = "Nível (1–5)")
+```
+:::::
+
+::::: {.cartao}
+### Temas dos projetos
+
+```{r}
+#| fig-height: 4
+temas <- unlist(lapply(projetos, `[[`, "categories"))
+fora <- c("Em andamento", "Doutorado", "Graduação", "Internacional", "Mestrado")
+temas <- temas[!temas %in% fora]
+freq <- sort(table(temas))
+par(mar = c(4, 9, 1, 1))
+barplot(freq, col = cor, border = NA, horiz = TRUE, las = 1,
+        cex.names = .8, xlab = "Projetos", xaxt = "n")
+axis(1, at = 0:max(freq))
+```
+:::::
+
+::::
+:::
+
+::: {#orientacoes .secao .secao-alt}
+## Orientações
+
+```{r}
+lista_orientacoes(ler_dados("orientacoes.yml"))
+```
+:::
+
+::: {#contato .secao}
+## Contato
+
+Estou aberto a colaborações em Manejo Integrado de Doenças, Epidemiologia, e Ciência de Dados.
+
+- <i class="bi bi-envelope"></i> **E-mail:** [gabrielfpaiva2009.gf@gmail.com](mailto:gabrielfpaiva2009.gf@gmail.com)
+- <i class="bi bi-linkedin"></i> **LinkedIn:** [https://www.linkedin.com/in/gabriel-ferreira-paiva-061429184/](https://www.linkedin.com/in/gabriel-ferreira-paiva-061429184/)
+- <i class="bi bi-github"></i> **GitHub:** [https://github.com/Gabrielgt40](https://github.com/Gabrielgt40)
+- <i class="bi bi-mortarboard"></i> **Lattes:** [http://lattes.cnpq.br/7550888367285952](http://lattes.cnpq.br/7550888367285952)
+:::

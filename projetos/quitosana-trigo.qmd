@@ -1,0 +1,37 @@
+---
+title: "Oligossacarídeo de quitosana na giberela e na brusone do trigo"
+subtitle: "Controle alternativo de doenças e de micotoxinas em trigo"
+categories: [Trigo, Controle alternativo, Mestrado]
+image: ../imagens/projetos/quitosana-trigo.svg
+---
+
+[← Voltar aos projetos](../index.qmd#projetos){.btn .btn-outline-primary .btn-sm}
+
+## Sobre o projeto
+
+Avaliamos a atividade antifúngica do oligossacarídeo de quitosana no crescimento de *Fusarium
+graminearum* e de *Pyricularia oryzae*, no desenvolvimento dos sintomas da giberela e da brusone e no
+acúmulo de desoxinivalenol (DON) em espigas e grãos de trigo. O produto foi testado em diferentes
+épocas, doses e combinações com fungicidas, em laboratório, casa de vegetação e campo. O trabalho
+originou minha dissertação de mestrado: *Chitosan oligosaccharide: use to control fusarium head blight
+and to reduce deoxynivalenol accumulation in wheat grains* (UFV, 2022).
+
+## Ficha
+
+| | |
+|---|---|
+| **Projetos** | *Oligossacarídeo de quitosana no controle da giberela e da micotoxina DON em grãos de trigo* (2021) · *Avaliação do oligossacarídeo de quitosana no controle da giberela e da micotoxina DON em combinação com fungicidas* (2022) · *Avaliação do oligossacarídeo de quitosana no controle da brusone do trigo in vitro e em casa de vegetação* (2022) |
+| **Situação** | Concluídos |
+| **Financiamento** | América Latina Agricultura Sustentável (ALAS); bolsa de mestrado CAPES |
+| **Coordenação** | Franklin Jackson Machado |
+| **Meu papel** | Integrante · mestrando |
+| **Equipe** | Emerson Medeiros Del Ponte, Edriely Souza Vilamil |
+
+## Publicações relacionadas
+
+- PAIVA, G. F.; DE ANDRADE, L. L. S.; DA SILVA, J. M.; DOS SANTOS, R. A.; DEL PONTE, E. M.; MACHADO, F. J. *Evaluation of chitosan oligosaccharide as an alternative treatment to mitigate Fusarium graminearum and mycotoxin contamination in wheat.* **Tropical Plant Pathology**, v.51, 2026.
+- PAIVA, G. F.; DEL PONTE, E. M.; MACHADO, F. J. *Fusarium graminearum sensitivity to chitosan oligosaccharide.* 52º Congresso Brasileiro de Fitopatologia, 2021 (resumo).
+- ANDRADE, L. L. S.; PAIVA, G. F.; DEL PONTE, E. M.; MACHADO, F. J. *Sensibilidade de Pyricularia oryzae ao oligossacarídeo de quitosana in vitro.* XI Simpósio sobre Atualidades em Fitopatologia, 2021 (resumo).
+- PAIVA, G. F.; DOPP, T.; SILVA, D. A. S.; ALVES, G. B.; BRAZ, M. D. O.; MACHADO, F. J. *Chitosan oligosaccharide sprays in combination with fungicides suppress Fusarium head blight severity and deoxynivalenol accumulation in wheat grains.* VII Congresso Brasileiro de Fitossanidade, 2024 (resumo).
+- ALVES, G. B.; PAIVA, G. F.; SILVA, D. A. S.; MACHADO, F. J. *Aplicação de oligossacarídeo de quitosana no controle de brusone em espigas de trigo.* VII Congresso Brasileiro de Fitossanidade, 2024 (resumo).
+- SILVA, D. A. S.; PAIVA, G. F.; *et al.*; MACHADO, F. J. *Effects of chitosan oligosaccharide-amended fungicide treatments on the control of Fusarium head blight in wheat.* 54º Congresso Brasileiro de Fitopatologia, 2025 (resumo).

@@ -1,0 +1,32 @@
+---
+title: "Controle da bactéria dextrana em cana-de-açúcar"
+subtitle: "Leuconostoc mesenteroides no Vale do Ivinhema (MS): levantamento e controle com cobre e óleos essenciais"
+categories: [Cana-de-açúcar, Controle alternativo, Graduação]
+image: ../imagens/projetos/dextrana-cana.svg
+---
+
+[← Voltar aos projetos](../index.qmd#projetos){.btn .btn-outline-primary .btn-sm}
+
+## Sobre o projeto
+
+A bactéria *Leuconostoc mesenteroides* contamina os colmos de cana-de-açúcar a partir do corte e produz
+dextrana, que acima de 300 ppm prejudica o processamento industrial (viscosidade do caldo, cristais
+desuniformes, problemas na centrifugação) e reduz a produção de açúcar. Na primeira fase, fizemos o
+levantamento da bactéria em usinas da região e testamos o cobre como antibacteriano, com um protótipo de
+lâmina e uma calda de sulfato de cobre aplicada nos facões no momento do corte. Na segunda, avaliamos a
+atividade antibacteriana de óleos essenciais (alecrim, eucalipto, menta e nim) in vitro e in vivo.
+
+## Ficha
+
+| | |
+|---|---|
+| **Projetos** | *Levantamento e controle da bactéria dextrana em área canavieira nas imediações do Vale do Ivinhema* (2017–2018) · *Atividade antibacteriana de óleos essenciais sobre Leuconostoc mesenteroides isolada em área canavieira do Vale do Ivinhema – MS* (2019–2020) |
+| **Situação** | Concluídos |
+| **Financiamento** | Instituto Federal de Mato Grosso do Sul (IFMS) |
+| **Coordenação** | Rosimaldo Soncela |
+| **Meu papel** | Integrante · iniciação científica |
+| **Equipe** | Tamires Aparecida Duarte de Souza, José Guilherme Lopes do Carmo Figueiredo, Francisco José Teixeira Gonçalves |
+
+## Publicações relacionadas
+
+- PAIVA, G. F.; SONCELA, R.; GONCALVES, F. J. T. *Impregnação do cobre ao ferro para revestimento de facões de máquinas colhedoras e o uso de aspersores com sulfato de cobre acoplado nos facões.* Semict – IFMS, 2018 (resumo expandido).

@@ -1,0 +1,62 @@
+<div id="barra-progresso"></div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  var barra = document.getElementById("barra-progresso");
+  function atualizarBarra() {
+    var total = document.documentElement.scrollHeight - window.innerHeight;
+    var feito = total > 0 ? window.scrollY / total : 0;
+    barra.style.width = (feito * 100) + "%";
+  }
+  window.addEventListener("scroll", atualizarBarra, { passive: true });
+  atualizarBarra();
+
+  var secoes = document.querySelectorAll(".secao[id]");
+  var links = document.querySelectorAll(".navbar a[href*='#']");
+  if ("IntersectionObserver" in window && secoes.length) {
+    var observador = new IntersectionObserver(function (entradas) {
+      entradas.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        links.forEach(function (a) {
+          var alvo = a.getAttribute("href").split("#")[1];
+          a.classList.toggle("active", alvo === e.target.id);
+        });
+      });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    secoes.forEach(function (s) { observador.observe(s); });
+  }
+
+  var revelaveis = document.querySelectorAll(".secao, .numeros");
+  if ("IntersectionObserver" in window) {
+    var revelador = new IntersectionObserver(function (entradas) {
+      entradas.forEach(function (e) {
+        if (e.isIntersecting) {
+          e.target.classList.add("visivel");
+          revelador.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.08 });
+    revelaveis.forEach(function (el) {
+      el.classList.add("revelar");
+      revelador.observe(el);
+    });
+  }
+
+  var alvo = document.getElementById("digitando");
+  if (alvo) {
+    var palavras = (alvo.dataset.palavras || "").split("|");
+    var i = 0, letra = 0, apagando = false;
+    function digitar() {
+      var p = palavras[i];
+      letra += apagando ? -1 : 1;
+      alvo.textContent = p.slice(0, letra);
+      var espera = apagando ? 40 : 90;
+      if (!apagando && letra === p.length) { apagando = true; espera = 1600; }
+      else if (apagando && letra === 0) { apagando = false; i = (i + 1) % palavras.length; espera = 300; }
+      setTimeout(digitar, espera);
+    }
+    digitar();
+  }
+});
+</script>

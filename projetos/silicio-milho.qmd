@@ -1,0 +1,29 @@
+---
+title: "Silício no manejo de doenças foliares do milho"
+subtitle: "Estratégias de aplicação de silício contra manchas foliares"
+categories: [Milho, Manejo]
+image: ../imagens/projetos/silicio-milho.svg
+---
+
+[← Voltar aos projetos](../index.qmd#projetos){.btn .btn-outline-primary .btn-sm}
+
+## Sobre o projeto
+
+Avaliação do efeito do silício, aplicado em diferentes estratégias, no manejo de manchas foliares da
+cultura do milho.
+
+## Ficha
+
+| | |
+|---|---|
+| **Período** | 2023 |
+| **Situação** | Concluído |
+| **Natureza** | Projeto de pesquisa |
+| **Coordenação** | Franklin Jackson Machado |
+| **Meu papel** | Integrante |
+| **Equipe** | Maik Leão dos Santos, Fabrício de Ávila Rodrigues |
+| **Estudantes** | 2 de doutorado |
+
+## Publicações relacionadas
+
+- GONZAGA, A. C. B. B.; SANTOS, M. L.; PAIVA, G. F.; LOURENCO, M. M. F.; RATUNDE, K. H.; MACHADO, F. J. *Efeito do silício em diferentes estratégias no manejo de manchas foliares do milho.* VII Congresso Brasileiro de Fitossanidade, 2024 (resumo).

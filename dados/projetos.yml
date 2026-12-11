@@ -1,0 +1,59 @@
+- title: "IA para quantificação da giberela do trigo"
+  description: "Modelo de aprendizado profundo que identifica e quantifica sintomas de giberela em imagens de espigas, integrado a um protótipo de aplicativo móvel para uso no campo. 2026–atual · Coordenador."
+  image: imagens/projetos/ia-giberela.svg
+  categories: [Em andamento, Trigo, IA]
+  path: ../projetos/ia-giberela.qmd
+
+- title: "Fenotipagem de podridões de espiga e grãos ardidos em milho"
+  description: "Estratégias e ferramentas para fenotipagem de alto rendimento de podridões de espiga e grãos ardidos. 2025–atual · Financiamento CNPq."
+  image: imagens/projetos/fenotipagem-milho.svg
+  categories: [Em andamento, Milho, Fenotipagem]
+  path: ../projetos/fenotipagem-milho.qmd
+
+- title: "Consulta sobre dados agrícolas por região e safra"
+  description: "Programa de computador para consulta de dados de produção agrícola do Brasil por região e safra. Registrado no INPI (BR512026008749-0) · UFMS, 2026."
+  image: imagens/projetos/software-inpi.svg
+  categories: [Software, Dados agrícolas]
+  path: ../projetos/software-inpi.qmd
+
+- title: "Cigarrinha-do-milho em Oklahoma (EUA)"
+  description: "Monitoramento de populações de Dalbulus maidis, vetor dos enfezamentos do milho, durante o doutorado sanduíche na Oklahoma State University. 2024–atual · Extensão."
+  image: imagens/projetos/cigarrinha-osu.svg
+  categories: [Internacional, Milho, Extensão]
+  path: ../projetos/cigarrinha-osu.qmd
+
+- title: "Podridões de colmo e espiga do milho em Minas Gerais"
+  description: "Diversidade de espécies de Fusarium, métodos de inoculação e de quantificação, ecologia e epidemiologia das podridões no sul e oeste de MG. Base da tese de doutorado. 2021–2026 · EPAMIG."
+  image: imagens/projetos/podridoes-milho.svg
+  categories: [Milho, Epidemiologia, Doutorado]
+  path: ../projetos/podridoes-milho.qmd
+
+- title: "Oligossacarídeo de quitosana na giberela e na brusone do trigo"
+  description: "Atividade antifúngica do oligossacarídeo de quitosana, sozinho e com fungicidas, no controle da giberela, da micotoxina DON e da brusone, em laboratório, casa de vegetação e campo. 2021–2022 · ALAS · Mestrado."
+  image: imagens/projetos/quitosana-trigo.svg
+  categories: [Trigo, Controle alternativo, Mestrado]
+  path: ../projetos/quitosana-trigo.qmd
+
+- title: "Redes de ensaios cooperativos de fungicidas"
+  description: "Planejamento, condução e análise de dados de ensaios em rede para avaliar fungicidas no controle de doenças de plantas, incluindo a giberela do trigo. 2021–2023 · Iharabras."
+  image: imagens/projetos/ensaios-fungicidas.svg
+  categories: [Fungicidas, Experimentação, Trigo]
+  path: ../projetos/ensaios-fungicidas.qmd
+
+- title: "Silício no manejo de doenças foliares do milho"
+  description: "Efeito de diferentes estratégias de aplicação de silício no manejo de manchas foliares do milho. 2023."
+  image: imagens/projetos/silicio-milho.svg
+  categories: [Milho, Manejo]
+  path: ../projetos/silicio-milho.qmd
+
+- title: "Controle da bactéria dextrana em cana-de-açúcar"
+  description: "Levantamento de Leuconostoc mesenteroides em áreas canavieiras do Vale do Ivinhema (MS) e controle com cobre e óleos essenciais. 2017–2020 · IFMS · Iniciação científica."
+  image: imagens/projetos/dextrana-cana.svg
+  categories: [Cana-de-açúcar, Controle alternativo, Graduação]
+  path: ../projetos/dextrana-cana.qmd
+
+- title: "Ciência na escola: cogumelos, horta e laboratório"
+  description: "Projetos de extensão com a Escola Municipal João de Lima Paes (Nova Andradina, MS): cultivo de cogumelos comestíveis, horta agroecológica e atividades de laboratório de ciências. 2019–2021 · IFMS."
+  image: imagens/projetos/extensao-escola.svg
+  categories: [Extensão, Educação]
+  path: ../projetos/extensao-escola.qmd

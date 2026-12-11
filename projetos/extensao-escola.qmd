@@ -1,0 +1,42 @@
+---
+title: "Ciência na escola: cogumelos, horta e laboratório"
+subtitle: "Projetos de extensão com a Escola Municipal Professor João de Lima Paes (Nova Andradina, MS)"
+categories: [Extensão, Educação]
+image: ../imagens/projetos/extensao-escola.svg
+---
+
+[← Voltar aos projetos](../index.qmd#projetos){.btn .btn-outline-primary .btn-sm}
+
+## Sobre os projetos
+
+Três projetos de extensão do IFMS – Campus Nova Andradina levaram atividades práticas de ciências para
+estudantes do ensino fundamental da Escola Municipal Professor João de Lima Paes.
+
+### Produção de cogumelos comestíveis (2020–2021)
+
+Cultivo de cogumelos como experiência prática no ensino de ciências para os alunos do 9º ano, da
+preparação dos substratos à colheita, acompanhado pelos alunos por plataformas digitais como YouTube e
+Google Meet. Gerou o material didático *Você sabe o que são cogumelos?* (2021).
+Coordenação: Luiz Henrique Costa Mota.
+
+### Horta agroecológica como ferramenta de ensino (2019)
+
+Implantação de uma horta escolar com oito canteiros, adubação orgânica e produção de mudas, usada
+como laboratório vivo para ciências, educação ambiental e alimentação saudável.
+Coordenação: Nancy Farfan Carrasco.
+
+### Laboratório de Ciências (2019)
+
+Atividades laboratoriais de biologia, física e química para os estudantes da escola, incluindo visita
+aos laboratórios do IFMS, com linguagem lúdica e adaptada à faixa etária.
+Coordenação: Reginaldo Aparecido Barbosa.
+
+## Ficha
+
+| | |
+|---|---|
+| **Período** | 2019 – 2021 |
+| **Situação** | Concluídos |
+| **Natureza** | Projetos de extensão |
+| **Financiamento** | Instituto Federal de Mato Grosso do Sul (IFMS) |
+| **Meu papel** | Integrante |

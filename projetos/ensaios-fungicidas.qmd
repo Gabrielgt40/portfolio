@@ -1,0 +1,30 @@
+---
+title: "Redes de ensaios cooperativos de fungicidas"
+subtitle: "Avaliação de fungicidas no controle de doenças de plantas no Brasil"
+categories: [Fungicidas, Experimentação, Trigo]
+image: ../imagens/projetos/ensaios-fungicidas.svg
+---
+
+[← Voltar aos projetos](../index.qmd#projetos){.btn .btn-outline-primary .btn-sm}
+
+## Sobre o projeto
+
+Planejamento e condução de experimentos e análise dos dados gerados por redes de ensaios cooperativos
+que avaliam fungicidas no controle de doenças de plantas no Brasil, incluindo uma rede dedicada à
+giberela do trigo.
+
+## Ficha
+
+| | |
+|---|---|
+| **Projetos** | *Rede de ensaios cooperativos para avaliação de fungicidas no controle de doenças de plantas* (2021–2022) · *Rede de ensaios cooperativos para avaliação de fungicidas no controle da giberela do trigo* (2023) |
+| **Situação** | Concluídos |
+| **Financiamento** | Iharabras S/A Indústrias Químicas (2021–2022) |
+| **Coordenação** | Franklin Jackson Machado |
+| **Meu papel** | Integrante |
+| **Equipe** | Emerson Medeiros Del Ponte, Maik Leão dos Santos, Maiara da Silva Freitas |
+
+## Trabalhos sobre fungicidas
+
+- MACHADO, F. J.; SILVA, C. N.; PAIVA, G. F.; *et al.*; DEL PONTE, E. M. *Sensitivity to tebuconazole and carbendazim in Fusarium graminearum species complex populations causing wheat head blight in southern Brazil.* **Tropical Plant Pathology**, v.48, 2023.
+- ANDRADE, S. M. P.; AUGUSTI, G. R.; PAIVA, G. F.; *et al.*; DEL PONTE, E. M. *Phenotypic and molecular characterization of the resistance to azoxystrobin and pyraclostrobin in Fusarium graminearum populations from Brazil.* **Plant Pathology**, 2022.

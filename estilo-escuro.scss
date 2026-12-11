@@ -1,0 +1,16 @@
+/*-- scss:defaults --*/
+
+$primary:   #4cc38a;
+$body-bg:   #0f1714;
+$body-color:#dfe8e3;
+$link-color: $primary;
+
+$font-family-sans-serif: "Inter", system-ui, sans-serif;
+$headings-font-weight: 700;
+$border-radius: 0.75rem;
+
+/*-- scss:rules --*/
+.cartao {
+  background: #16211c;
+  border: 1px solid rgba($primary, .25);
+}

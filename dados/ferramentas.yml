@@ -1,0 +1,19 @@
+- grupo: "Programação e dados"
+  icone: "bi bi-code-slash"
+  itens:
+    - { nome: "R",                          nivel: 5 }
+    - { nome: "Power BI",                   nivel: 5 }
+    - { nome: "Microsoft Office",           nivel: 5 }
+    - { nome: "Desenvolvimento de software", nivel: 3 }
+
+- grupo: "Estatística e modelagem"
+  icone: "bi bi-graph-up"
+  itens:
+    - { nome: "Epidemiologia",                              nivel: 5 }
+    - { nome: "Análise estatística e visualização de dados", nivel: 5 }
+    - { nome: "IA e visão computacional",                   nivel: 2 }
+
+- grupo: "Fitopatologia"
+  icone: "bi bi-virus"
+  itens:
+    - { nome: "Manejo integrado de doenças", nivel: 5 }

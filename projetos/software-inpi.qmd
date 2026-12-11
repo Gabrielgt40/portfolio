@@ -1,0 +1,24 @@
+---
+title: "Consulta sobre dados agrícolas por região e safra"
+subtitle: "Programa de computador registrado no INPI"
+categories: [Software, Dados agrícolas]
+image: ../imagens/projetos/software-inpi.svg
+---
+
+[← Voltar aos projetos](../index.qmd#projetos){.btn .btn-outline-primary .btn-sm}
+
+## Sobre o programa
+
+Programa de computador para consulta de dados de produção agrícola do Brasil, organizados por região
+e por safra.
+
+## Ficha
+
+| | |
+|---|---|
+| **Título do registro** | Consulta sobre dados agrícolas por região e safra do Brasil |
+| **Registro INPI** | BR512026008749-0 |
+| **Depósito** | 20/09/2026 |
+| **Concessão** | 13/10/2026 |
+| **Financiadora** | Universidade Federal de Mato Grosso do Sul (UFMS) |
+| **Finalidade** | Consulta sobre dados de produção agrícola |

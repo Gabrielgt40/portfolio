@@ -1,0 +1,34 @@
+---
+title: "IA para quantificação da giberela do trigo"
+subtitle: "Sistema baseado em inteligência artificial para quantificar a giberela a partir de imagens de espigas"
+categories: [Em andamento, Trigo, IA]
+image: ../imagens/projetos/ia-giberela.svg
+---
+
+[← Voltar aos projetos](../index.qmd#projetos){.btn .btn-outline-primary .btn-sm}
+
+## Sobre o projeto
+
+O projeto desenvolve um modelo de inteligência artificial capaz de identificar sintomas de giberela em
+espigas de trigo a partir de imagens digitais. Para isso, está sendo construído um banco de imagens
+com espigas em diferentes níveis de severidade, usado para treinar e validar modelos de aprendizado
+profundo. O modelo será integrado a um protótipo de aplicativo móvel para analisar imagens capturadas
+no campo, auxiliando pesquisadores, técnicos e produtores a detectar a doença de forma mais rápida,
+padronizada e acessível.
+
+## Ficha
+
+| | |
+|---|---|
+| **Período** | 2026 – atual |
+| **Situação** | Em andamento |
+| **Natureza** | Projeto de pesquisa |
+| **Meu papel** | Coordenador (responsável) |
+| **Equipe** | Maximilian Jaderson de Melo, Izamara Marzolla Gutierres Jacob Machado, Guilherme Figueiredo Terenciani, Vitor Lucio Padilha Oliveira |
+| **Estudantes** | 1 de graduação, 1 de especialização, 2 de mestrado e 1 de doutorado |
+
+## Produtos esperados
+
+- Banco de imagens de espigas com diferentes níveis de severidade
+- Modelo de aprendizado profundo para quantificar a doença
+- Protótipo de aplicativo móvel para uso no campo

@@ -1,0 +1,30 @@
+---
+title: "Cigarrinha-do-milho em Oklahoma (EUA)"
+subtitle: "Monitoramento de populações de Dalbulus maidis durante o doutorado sanduíche"
+categories: [Internacional, Milho, Extensão]
+image: ../imagens/projetos/cigarrinha-osu.svg
+---
+
+[← Voltar aos projetos](../index.qmd#projetos){.btn .btn-outline-primary .btn-sm}
+
+## Sobre o projeto
+
+Durante o doutorado sanduíche no Department of Entomology and Plant Pathology da Oklahoma State
+University, participei de projetos de pesquisa e extensão sobre a distribuição geográfica, a identificação
+de hospedeiros e a caracterização da cigarrinha-do-milho (*Dalbulus maidis*), vetor de molicutes e vírus
+associados ao complexo dos enfezamentos do milho.
+
+## Ficha
+
+| | |
+|---|---|
+| **Período** | Outubro de 2024 – atual |
+| **Instituição** | Oklahoma State University (Stillwater, Oklahoma, EUA) |
+| **Natureza** | Extensão universitária e pesquisa |
+| **Vínculo** | Doutorado sanduíche (bolsista) |
+| **Linhas de pesquisa** | Biologia molecular · Manejo de doenças |
+
+## Publicações relacionadas
+
+- JINEZ-RODRIGUEZ, I. E.; MULLER, L.; ZAMBIASI, J. M.; FERREIRA PAIVA, G.; *et al.*; DUFFECK, M. *First report of a 16SrI-B phytoplasma ('Phytoplasma asteris') associated to maize bushy stunt in Oklahoma.* **Plant Disease**, v.110, p.4113, 2026.
+- MULLER, L.; PAIVA, G. F.; DUFFECK, M. R.; LOFTON, J. *Fungicide application to manage soybean foliar disease in Oklahoma: is it worth it?* Plant Health 2025, Honolulu (resumo).

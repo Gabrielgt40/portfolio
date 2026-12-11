@@ -1,0 +1,29 @@
+/*-- scss:defaults --*/
+
+$primary:   #1f6f50;
+$secondary: #6c757d;
+$success:   #2e9d6a;
+$body-bg:   #fbfcfb;
+$body-color:#1d2a24;
+$link-color: $primary;
+
+$font-family-sans-serif: "Inter", system-ui, sans-serif;
+$headings-font-family:   "Inter", system-ui, sans-serif;
+$font-family-monospace:  "JetBrains Mono", monospace;
+$headings-font-weight: 700;
+
+$border-radius: 0.75rem;
+
+/*-- scss:rules --*/
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=JetBrains+Mono&display=swap");
+
+.navbar-brand {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.cartao {
+  background: #ffffff;
+  border: 1px solid rgba($primary, .15);
+}
